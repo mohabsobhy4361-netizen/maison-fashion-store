@@ -1,0 +1,349 @@
+:root {
+  --color-primary: #1a1a1a;
+  --color-accent: #c9a96e;
+  --color-bg: #faf8f5;
+  --color-white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background: var(--color-bg);
+  color: var(--color-primary);
+}
+
+/* الهيدر */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--color-primary);
+}
+
+/* الهيرو */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a, #3a3a3a);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.85;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: var(--color-accent);
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+/* صفحة المنتج */
+.product-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  padding: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main-image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: #2c2c2c;
+  transition: background 0.4s ease;
+}
+
+.thumbnails {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.thumb {
+  width: 70px;
+  height: 90px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  background: #ccc;
+}
+
+.thumb.active {
+  border-color: var(--color-accent);
+}
+
+.category {
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+}
+
+.product-info h1 {
+  font-size: 2.2rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.price {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  opacity: 0.8;
+}
+
+.option-group {
+  margin-bottom: 1.8rem;
+}
+
+.option-group h3 {
+  font-size: 0.95rem;
+  margin-bottom: 0.7rem;
+}
+
+.colors, .sizes {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.color-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.color-btn.active {
+  border-color: var(--color-primary);
+  outline: 2px solid var(--color-bg);
+  outline-offset: -4px;
+}
+
+.size-btn {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--color-primary);
+  background: transparent;
+  cursor: pointer;
+}
+
+.size-btn.active {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.quantity {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-primary);
+}
+
+.quantity button {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.quantity span {
+  width: 50px;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn-primary,
+.btn-tryon {
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.btn-tryon {
+  background: var(--color-accent);
+  color: var(--color-primary);
+  letter-spacing: 2px;
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+  .product-page {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.5rem;
+  }
+}
+/* السلة */
+.cart-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #ddd;
+  flex-wrap: wrap;
+}
+
+.cart-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-controls button {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--color-primary);
+  background: transparent;
+  cursor: pointer;
+}
+
+.cart-controls .remove {
+  border-color: #b00020;
+  color: #b00020;
+}
+
+.swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  vertical-align: middle;
+  border: 1px solid #999;
+}
+
+.cart-summary {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.cart-summary .btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.back-link {
+  display: block;
+  margin-top: 1rem;
+  color: var(--color-primary);
+}
+
+.empty {
+  padding: 3rem 0;
+  text-align: center;
+  opacity: 0.7;
+}
+/* صفحة الـ Try-On */
+.tryon-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.garment-info {
+  opacity: 0.7;
+  margin-bottom: 1.5rem;
+}
+
+.consent {
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  opacity: 0.85;
+}
+
+.tryon-stage {
+  margin: 2rem auto;
+}
+
+.tryon-stage video,
+#preview {
+  width: 100%;
+  max-width: 640px;
+  border-radius: 8px;
+  background: #000;
+}
+
+.tryon-controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.tryon-controls button {
+  padding: 0.9rem 1.8rem;
+  cursor: pointer;
+  border: none;
+}
+
+#preview {
+  margin-top: 2rem;
+}
+.logo {
+  text-decoration: none;
+  color: var(--color-primary);
+}
+.tryon-note {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background: #f3e9d8;
+  border-right: 3px solid var(--color-accent);
+  text-align: center;
+}

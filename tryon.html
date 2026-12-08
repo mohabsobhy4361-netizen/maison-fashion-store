@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON | Virtual Fitting Room</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">MAISON</a>
+    <nav class="main-nav">
+      <a href="product.html">رجوع للمنتج</a>
+    </nav>
+  </header>
+
+  <main class="tryon-page">
+    <h1>Virtual Fitting Room</h1>
+    <p id="garmentInfo" class="garment-info"></p>
+
+    <p class="consent">
+      نحتاج إذن الكاميرا عشان نعرض عليك الملابس على جسمك مباشرة. الصورة بتتعالج على جهازك
+      ومش بتتسجل. تقدر توقف الكاميرا في أي وقت.
+    </p>
+
+    <button id="startBtn" class="btn-tryon">افتح الكاميرا</button>
+
+    <div class="tryon-stage">
+      <video id="video" autoplay playsinline muted hidden></video>
+    </div>
+
+    <div class="tryon-controls">
+      <button id="captureBtn" class="btn-primary" hidden>التقط صورة</button>
+      <button id="stopBtn" class="btn-primary" hidden>إيقاف الكاميرا</button>
+    </div>
+
+    <img id="preview" alt="الصورة الملتقطة" hidden>
+  </main>
+
+  <script src="tryon.js"></script>
+</body>
+</html>

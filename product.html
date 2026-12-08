@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON | تفاصيل المنتج</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">MAISON</a>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="cart.html">السلة (<span class="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="product-page">
+    <div class="product-gallery">
+      <div class="main-image" id="mainImage"></div>
+      <div class="thumbnails">
+        <button class="thumb active" data-color="#2c2c2c"></button>
+        <button class="thumb" data-color="#8b6f47"></button>
+        <button class="thumb" data-color="#4a5d4e"></button>
+      </div>
+    </div>
+
+    <div class="product-info">
+      <p class="category">معطف كلاسيك</p>
+      <h1>معطف صوف طويل</h1>
+      <p class="price">1,450 ج.م</p>
+      <p class="description">
+        معطف مصنوع من الصوف الفاخر، قصة مريحة وتصميم يناسب الأيام الباردة والمناسبات.
+      </p>
+
+      <div class="option-group">
+        <h3>اللون</h3>
+        <div class="colors">
+          <button class="color-btn active" style="background:#2c2c2c" data-color="#2c2c2c" aria-label="أسود"></button>
+          <button class="color-btn" style="background:#8b6f47" data-color="#8b6f47" aria-label="بني"></button>
+          <button class="color-btn" style="background:#4a5d4e" data-color="#4a5d4e" aria-label="أخضر"></button>
+        </div>
+      </div>
+
+      <div class="option-group">
+        <h3>المقاس</h3>
+        <div class="sizes">
+          <button class="size-btn">S</button>
+          <button class="size-btn active">M</button>
+          <button class="size-btn">L</button>
+          <button class="size-btn">XL</button>
+        </div>
+      </div>
+
+      <div class="option-group">
+        <h3>الكمية</h3>
+        <div class="quantity">
+          <button id="minus">−</button>
+          <span id="qty">1</span>
+          <button id="plus">+</button>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn-primary">أضف للسلة</button>
+        <button class="btn-tryon">TRY IT ON</button>
+        <p id="tryonNote" class="tryon-note" hidden>
+  خدمة الـ Try-On الذكي مش متاحة حاليًا، جرّب تاني بعد شوية.
+</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="cart.js"></script>
+  <script src="product.js"></script>
+  <script src="https://anywear.decart.ai/widget/latest/anywear.js?domain=MAISON" async
+    onerror="document.getElementById('tryonNote').hidden = false"></script>
+</body>
+</html>
